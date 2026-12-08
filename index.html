@@ -172,28 +172,48 @@
 
 <section id="cases">
   <div class="wrap">
-    <div class="eyebrow">How I Troubleshoot</div>
-    <h2>Selected Technical Case Studies</h2>
-    <p class="section-intro">These are sanitized examples of the way I work through infrastructure and endpoint problems: establish what still works, isolate the fault domain, test the most likely causes, and escalate only after the problem has been narrowed.</p>
+    <div class="eyebrow">Higher-Impact Work</div>
+    <h2>Selected Technical & Operational Case Studies</h2>
+    <p class="section-intro">These examples better represent the level of work I want to be judged on: multi-layer infrastructure troubleshooting, cloud networking, automation, and ownership of complex projects.</p>
 
     <div class="casegrid">
       <article class="casecard">
-        <div class="status">Network / DNS</div>
-        <h3>Corporate Web Access Failure</h3>
+        <div class="status">Enterprise Infrastructure</div>
+        <h3>Azure VM Access Failure — Fault Domain Isolation</h3>
 
         <div class="casephase">
-          <span>Problem</span>
-          <p>A corporate homepage was presenting a trust/security failure instead of loading normally.</p>
+          <span>Situation</span>
+          <p>Azure-hosted virtual machines were reachable at the network level, but users could not establish normal remote access. Endpoint tooling still showed the systems online, creating conflicting signals across the stack.</p>
         </div>
 
         <div class="casephase">
           <span>Investigation</span>
-          <p>Compared the expected URL with the failing path, tested name resolution, checked direct IP connectivity, and separated basic reachability from HTTPS and naming behavior.</p>
+          <p>Compared VM reachability, RDP behavior, endpoint status, remote-management availability, and security controls. Used the evidence to separate basic VM/network health from the access-control layer rather than treating the failure as a generic VM outage.</p>
         </div>
 
         <div class="casephase">
           <span>Outcome</span>
-          <p>Confirmed the destination itself was reachable and narrowed the issue to the URL / HTTPS / naming layer. Escalated with evidence showing what worked and what did not.</p>
+          <p>Narrowed the issue to the security/access path affecting Azure VMs and routed it to the owning cloud/security teams with the tests already completed and the remaining blocker clearly documented.</p>
+        </div>
+      </article>
+
+      <article class="casecard">
+        <div class="status">Azure Networking & Security</div>
+        <h3>Application Delivery + Firewall Build & Troubleshooting</h3>
+
+        <div class="casephase">
+          <span>Build</span>
+          <p>Created Azure network environments with dedicated subnets, Windows Server/IIS backends, Application Gateway listeners and backend pools, path-based routing, Azure Firewall, user-defined routes, DNS configuration, and DNAT/network/application rules.</p>
+        </div>
+
+        <div class="casephase">
+          <span>Troubleshooting</span>
+          <p>Worked through failed firewall provisioning using Activity Logs and resource JSON, corrected rule collection placement and priority conflicts, and validated routing, health probes, backend status, and TCP reachability.</p>
+        </div>
+
+        <div class="casephase">
+          <span>Outcome</span>
+          <p>Reached healthy Application Gateway backends with HTTP 200 probe responses, completed firewall lab validations, and documented exactly what was verified versus what remained unconfirmed.</p>
         </div>
       </article>
 
@@ -203,47 +223,37 @@
 
         <div class="casephase">
           <span>Problem</span>
-          <p>Device inventory information had to be gathered and maintained across Webex Control Hub, creating a manual process for support staff who needed a centralized, editable inventory.</p>
-        </div>
-
-        <div class="casephase">
-          <span>Investigation</span>
-          <p>Reviewed the Webex device inventory fields and Devices API, tested organization-level API access, identified the metadata that could be collected automatically, and designed a one-time read-only extraction workflow.</p>
+          <p>Support staff needed a centralized, editable device inventory instead of repeatedly gathering device details manually from Webex Control Hub.</p>
         </div>
 
         <div class="casephase">
           <span>Build</span>
-          <p>Created a Python script that calls the Webex Devices API, parses device metadata, and uses openpyxl to generate an Excel workbook. The API token was supplied through a temporary environment variable instead of being embedded in the script or workbook.</p>
+          <p>Validated Webex Devices API access, wrote a Python extraction workflow with requests, generated Excel output with openpyxl, and kept API authentication outside the code through environment variables.</p>
         </div>
 
         <div class="casephase">
           <span>Outcome</span>
-          <p>Produced a centralized Excel inventory that could be shared in OneDrive and maintained by the support team, while leaving room for future Workspace API and RoomOS/xAPI enrichment.</p>
+          <p>Produced a shareable OneDrive-based inventory that Tier II could maintain and extend, while establishing a path for future Workspace API and RoomOS/xAPI enrichment.</p>
         </div>
       </article>
 
       <article class="casecard">
-        <div class="status">Azure / Network Security</div>
-        <h3>Azure Firewall Provisioning & Routing Lab</h3>
+        <div class="status">Project Leadership</div>
+        <h3>Large-Scale Project Delivery</h3>
 
         <div class="casephase">
-          <span>Problem</span>
-          <p>An Azure Firewall and its policy entered a failed provisioning state while the lab also required routed traffic, DNS access, and inbound DNAT configuration.</p>
+          <span>Scope</span>
+          <p>Before moving fully into IT, managed and supported complex commercial demolition and construction programs involving major sites, multiple vendors, schedules, budgets, compliance requirements, staffing, and operational logistics.</p>
         </div>
 
         <div class="casephase">
-          <span>Investigation</span>
-          <p>Used Azure Activity Logs and resource JSON to inspect the failed update, reviewed rule collection placement and priorities, and validated the route path through the firewall private IP.</p>
+          <span>Responsibility</span>
+          <p>Coordinated RFIs, submittals, procurement, reporting, quality control, vendor communication, staffing, scheduling, budgets, and issue resolution across concurrent projects.</p>
         </div>
 
         <div class="casephase">
-          <span>Build / Correction</span>
-          <p>Configured the default route, application and network rules, DNS handling, and a DNAT rule for TCP 3389. Corrected rule placement and priority conflicts until the lab validations completed successfully.</p>
-        </div>
-
-        <div class="casephase">
-          <span>Outcome</span>
-          <p>Validated TCP reachability to the firewall public endpoint and documented both the successful configuration and the remaining limits of what was independently verified.</p>
+          <span>Notable Work</span>
+          <p>Project experience included work supporting the World Trade Center North Tower/PATH area and the Apple Cube rebuild — experience that still influences how I organize technical work, communicate across teams, and manage risk.</p>
         </div>
       </article>
     </div>
