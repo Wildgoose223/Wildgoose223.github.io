@@ -198,42 +198,52 @@
       </article>
 
       <article class="casecard">
-        <div class="status">Endpoint Recovery</div>
-        <h3>Complete Workstation Audio Failure</h3>
+        <div class="status">API / Automation</div>
+        <h3>Webex Device Inventory POC</h3>
 
         <div class="casephase">
           <span>Problem</span>
-          <p>A user needed audio for a meeting, but the workstation had lost functional audio completely.</p>
+          <p>Device inventory information had to be gathered and maintained across Webex Control Hub, creating a manual process for support staff who needed a centralized, editable inventory.</p>
         </div>
 
         <div class="casephase">
           <span>Investigation</span>
-          <p>Focused on the endpoint rather than the meeting application, isolated the failure to the audio driver stack, and identified a corrupted driver condition.</p>
+          <p>Reviewed the Webex device inventory fields and Devices API, tested organization-level API access, identified the metadata that could be collected automatically, and designed a one-time read-only extraction workflow.</p>
+        </div>
+
+        <div class="casephase">
+          <span>Build</span>
+          <p>Created a Python script that calls the Webex Devices API, parses device metadata, and uses openpyxl to generate an Excel workbook. The API token was supplied through a temporary environment variable instead of being embedded in the script or workbook.</p>
         </div>
 
         <div class="casephase">
           <span>Outcome</span>
-          <p>Removed the affected driver and rebooted the system so Windows could reinstall a clean default driver. Audio functionality returned without requiring a device replacement.</p>
+          <p>Produced a centralized Excel inventory that could be shared in OneDrive and maintained by the support team, while leaving room for future Workspace API and RoomOS/xAPI enrichment.</p>
         </div>
       </article>
 
       <article class="casecard">
-        <div class="status">Virtualization / Access</div>
-        <h3>VM & Citrix Access Triage</h3>
+        <div class="status">Azure / Network Security</div>
+        <h3>Azure Firewall Provisioning & Routing Lab</h3>
 
         <div class="casephase">
           <span>Problem</span>
-          <p>Users may report a virtual machine, Citrix session, or remote desktop as simply “not working,” with several possible layers involved.</p>
+          <p>An Azure Firewall and its policy entered a failed provisioning state while the lab also required routed traffic, DNS access, and inbound DNAT configuration.</p>
         </div>
 
         <div class="casephase">
           <span>Investigation</span>
-          <p>Check VM and session health, user connections, authentication state, endpoint status, RDP reachability, network behavior, and security/access restrictions before deciding where the failure sits.</p>
+          <p>Used Azure Activity Logs and resource JSON to inspect the failed update, reviewed rule collection placement and priorities, and validated the route path through the firewall private IP.</p>
+        </div>
+
+        <div class="casephase">
+          <span>Build / Correction</span>
+          <p>Configured the default route, application and network rules, DNS handling, and a DNAT rule for TCP 3389. Corrected rule placement and priority conflicts until the lab validations completed successfully.</p>
         </div>
 
         <div class="casephase">
           <span>Outcome</span>
-          <p>Resolve issues that fall within assigned access and route infrastructure or security-owned failures with the likely fault domain, tests already completed, and remaining blocker documented.</p>
+          <p>Validated TCP reachability to the firewall public endpoint and documented both the successful configuration and the remaining limits of what was independently verified.</p>
         </div>
       </article>
     </div>
