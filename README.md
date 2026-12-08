@@ -1,26 +1,26 @@
 # Samuel O'Brien — Infrastructure, Cloud & Automation Portfolio
 
-This repository hosts my personal technical portfolio:
+Live site: **https://wildgoose223.github.io/**
 
-**https://wildgoose223.github.io/**
-
-The site highlights enterprise infrastructure troubleshooting, Azure labs, automation projects, API integrations, data analytics projects, and selected work in development.
+This portfolio highlights hands-on enterprise troubleshooting, Azure networking and infrastructure labs, automation, API integrations, data analytics, and selected projects in development.
 
 ## Focus Areas
 - Infrastructure and systems support
 - Microsoft 365, Active Directory, Entra ID, and Intune
 - Citrix and VMware troubleshooting
-- Azure networking and infrastructure
-- Python, PowerShell, SQL, PostgreSQL, and REST APIs
-- IT operations, automation, and technical problem solving
+- Azure networking, application delivery, security, and operations
+- Python, PowerShell, SQL, PostgreSQL, REST APIs, and Power Apps
+- Incident triage, evidence-driven troubleshooting, and cross-team escalation
 
-## Featured Projects
+## Featured Work
 - Project2026 Gaming Trend Analytics Platform
 - YouTube Gaming Trend Analyzer
+- Azure Application Gateway lab
+- Azure Firewall and troubleshooting lab
 - Webex Device Inventory POC
-- Azure Networking & Infrastructure Labs
 - IT Ticket Routing Prototype
+- Browser Extension Deployment & Policy Troubleshooting
 - TicketLens
 - Mio / MIOS
 
-Work-related case studies are intentionally sanitized to avoid exposing proprietary company information.
+Work-related examples are intentionally sanitized. Internal names, screenshots, credentials, proprietary data, and restricted implementation details are not published.
