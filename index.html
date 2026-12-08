@@ -34,7 +34,18 @@
     .proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:22px}
     .proofbox{background:#10182b;border:1px solid var(--line);border-radius:14px;padding:18px}
     .proofbox strong{display:block;margin-bottom:5px}.proofbox span{color:var(--muted);font-size:.94rem}
-    .case{border-left:3px solid var(--accent2);padding-left:18px;margin:25px 0}.case strong{display:block;margin-bottom:4px}.case p{margin:.25rem 0;color:var(--muted)}
+    .casegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:24px}
+    .casecard{background:linear-gradient(180deg,#151f37,#0f1729);border:1px solid var(--line);border-radius:16px;padding:22px;position:relative;overflow:hidden}
+    .casecard:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(var(--accent),var(--accent2))}
+    .casecard h3{margin:.25rem 0 1rem;font-size:1.15rem}
+    .casephase{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.07)}
+    .casephase:first-of-type{margin-top:0;padding-top:0;border-top:0}
+    .casephase span{display:block;color:var(--accent);font-size:.72rem;font-weight:850;letter-spacing:.09em;text-transform:uppercase;margin-bottom:4px}
+    .casephase p{margin:0;color:var(--muted);font-size:.94rem}
+    .methodbar{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:26px}
+    .methodstep{padding:12px 10px;text-align:center;border:1px solid var(--line);border-radius:10px;background:#0f1729;font-size:.84rem;font-weight:700;color:#dbe7fb}
+    .methodstep b{display:block;color:var(--accent);font-size:.72rem;margin-bottom:3px}
+    @media(max-width:760px){.methodbar{grid-template-columns:1fr 1fr}}
     .skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
     .skillbox{padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
     .skillbox h3{margin:0 0 7px;font-size:1rem}.skillbox p{margin:0;color:var(--muted);font-size:.94rem}
@@ -161,27 +172,78 @@
 
 <section id="cases">
   <div class="wrap">
+    <div class="eyebrow">How I Troubleshoot</div>
     <h2>Selected Technical Case Studies</h2>
-    <p class="section-intro">Sanitized examples of how I approach support and infrastructure problems in an enterprise environment.</p>
+    <p class="section-intro">These are sanitized examples of the way I work through infrastructure and endpoint problems: establish what still works, isolate the fault domain, test the most likely causes, and escalate only after the problem has been narrowed.</p>
 
-    <div class="case">
-      <strong>Connectivity / DNS fault isolation</strong>
-      <p>Investigated a corporate web access issue by testing name resolution, direct IP connectivity, URL behavior, and HTTPS handling. Narrowed the problem to the naming/redirect layer and escalated with evidence instead of forwarding a vague “site is down” ticket.</p>
+    <div class="casegrid">
+      <article class="casecard">
+        <div class="status">Network / DNS</div>
+        <h3>Corporate Web Access Failure</h3>
+
+        <div class="casephase">
+          <span>Problem</span>
+          <p>A corporate homepage was presenting a trust/security failure instead of loading normally.</p>
+        </div>
+
+        <div class="casephase">
+          <span>Investigation</span>
+          <p>Compared the expected URL with the failing path, tested name resolution, checked direct IP connectivity, and separated basic reachability from HTTPS and naming behavior.</p>
+        </div>
+
+        <div class="casephase">
+          <span>Outcome</span>
+          <p>Confirmed the destination itself was reachable and narrowed the issue to the URL / HTTPS / naming layer. Escalated with evidence showing what worked and what did not.</p>
+        </div>
+      </article>
+
+      <article class="casecard">
+        <div class="status">Endpoint Recovery</div>
+        <h3>Complete Workstation Audio Failure</h3>
+
+        <div class="casephase">
+          <span>Problem</span>
+          <p>A user needed audio for a meeting, but the workstation had lost functional audio completely.</p>
+        </div>
+
+        <div class="casephase">
+          <span>Investigation</span>
+          <p>Focused on the endpoint rather than the meeting application, isolated the failure to the audio driver stack, and identified a corrupted driver condition.</p>
+        </div>
+
+        <div class="casephase">
+          <span>Outcome</span>
+          <p>Removed the affected driver and rebooted the system so Windows could reinstall a clean default driver. Audio functionality returned without requiring a device replacement.</p>
+        </div>
+      </article>
+
+      <article class="casecard">
+        <div class="status">Virtualization / Access</div>
+        <h3>VM & Citrix Access Triage</h3>
+
+        <div class="casephase">
+          <span>Problem</span>
+          <p>Users may report a virtual machine, Citrix session, or remote desktop as simply “not working,” with several possible layers involved.</p>
+        </div>
+
+        <div class="casephase">
+          <span>Investigation</span>
+          <p>Check VM and session health, user connections, authentication state, endpoint status, RDP reachability, network behavior, and security/access restrictions before deciding where the failure sits.</p>
+        </div>
+
+        <div class="casephase">
+          <span>Outcome</span>
+          <p>Resolve issues that fall within assigned access and route infrastructure or security-owned failures with the likely fault domain, tests already completed, and remaining blocker documented.</p>
+        </div>
+      </article>
     </div>
 
-    <div class="case">
-      <strong>Endpoint audio recovery</strong>
-      <p>Diagnosed a complete audio failure on a workstation, identified a corrupted driver condition, removed the affected driver, rebooted the system, and restored functionality through Windows driver reinstallation.</p>
-    </div>
-
-    <div class="case">
-      <strong>Virtualization and access troubleshooting</strong>
-      <p>Investigate Citrix session health, VMware virtual machine availability, authentication, user connections, endpoint state, networking, and access restrictions before involving infrastructure or security teams.</p>
-    </div>
-
-    <div class="case">
-      <strong>Escalation with narrowed evidence</strong>
-      <p>When an issue requires another team's permissions or ownership, I try to determine the likely fault domain first—identity, endpoint, network, security control, application, or infrastructure—then send the owning team what has already been tested and what remains unresolved.</p>
+    <div class="methodbar" aria-label="Troubleshooting workflow">
+      <div class="methodstep"><b>01</b>Establish symptoms</div>
+      <div class="methodstep"><b>02</b>Verify what works</div>
+      <div class="methodstep"><b>03</b>Isolate the layer</div>
+      <div class="methodstep"><b>04</b>Test the cause</div>
+      <div class="methodstep"><b>05</b>Resolve or escalate</div>
     </div>
   </div>
 </section>
