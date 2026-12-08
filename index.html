@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Samuel O'Brien — Infrastructure, cloud, automation, and technical project portfolio.">
+  <title>Samuel O'Brien | Infrastructure • Cloud • Automation</title>
+  <style>
+    :root{
+      --bg:#0b1020;--panel:#121a2d;--panel2:#17213a;--text:#eef4ff;--muted:#aebbd2;
+      --accent:#6ee7ff;--accent2:#8b9cff;--line:#263554;--max:1120px
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:
+      radial-gradient(circle at top right,#152044 0,transparent 35%),var(--bg);color:var(--text);line-height:1.6}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .wrap{max-width:var(--max);margin:auto;padding:0 22px}
+    nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px}
+    .brand{font-weight:800;letter-spacing:.2px}
+    .navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+    header{padding:96px 0 72px}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem}
+    h1{font-size:clamp(2.7rem,7vw,5.6rem);line-height:1.02;margin:.35rem 0 1rem;max-width:900px}
+    .lead{font-size:1.2rem;color:var(--muted);max-width:800px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:11px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);font-weight:700}
+    .btn.primary{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#07111d;border:0}
+    section{padding:64px 0}
+    h2{font-size:2rem;margin:0 0 10px}.section-intro{color:var(--muted);max-width:760px;margin-bottom:28px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+    .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:22px}
+    .card h3{margin-top:0;font-size:1.22rem}.card p{color:var(--muted)}
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}
+    .tag{font-size:.78rem;padding:5px 8px;border-radius:999px;background:#0d1630;border:1px solid var(--line);color:#c8d6ef}
+    .status{font-size:.78rem;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
+    .case{border-left:3px solid var(--accent2);padding-left:18px;margin:24px 0}
+    .case strong{display:block;margin-bottom:4px}.case p{margin:.25rem 0;color:var(--muted)}
+    .skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+    .skillbox{padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+    .skillbox h3{margin:0 0 7px;font-size:1rem}.skillbox p{margin:0;color:var(--muted);font-size:.94rem}
+    footer{border-top:1px solid var(--line);padding:34px 0 50px;color:var(--muted)}
+    @media(max-width:650px){.navlinks{display:none}header{padding-top:70px}}
+  </style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <div class="brand">Samuel O'Brien</div>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Case Studies</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="wrap">
+  <div class="eyebrow">Infrastructure • Cloud • Automation</div>
+  <h1>I troubleshoot systems, build useful tools, and keep learning deeper infrastructure.</h1>
+  <p class="lead">Azure Fundamentals-certified IT Support Specialist II with hands-on enterprise experience across identity, endpoints, virtualization, networking, Microsoft 365, Intune, Citrix, VMware, ServiceNow, and business-critical applications. I am building toward systems administration, infrastructure, and cloud operations roles.</p>
+  <div class="cta">
+    <a class="btn primary" href="#projects">View Projects</a>
+    <a class="btn" href="https://github.com/Wildgoose223">GitHub Profile</a>
+    <a class="btn" href="mailto:Samob2319@gmail.com">Email Me</a>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p class="section-intro">My background combines enterprise IT support, infrastructure troubleshooting, automation, data projects, and prior project management. I am especially interested in roles where I can move beyond ticket resolution into deeper platform ownership, systems administration, cloud operations, and engineering-focused work.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Selected Projects</h2>
+    <p class="section-intro">A mix of public software projects, infrastructure labs, automation work, and sanitized enterprise proof-of-concepts.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="status">Public Project</div>
+        <h3>Project2026 — Gaming Trend Analytics Platform</h3>
+        <p>Multi-source analytics platform that compares gaming trends across YouTube and Steam, stores historical snapshots in PostgreSQL, enriches data through RAWG, and generates a hosted dashboard.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">YouTube API</span><span class="tag">Steam API</span><span class="tag">RAWG API</span><span class="tag">HTML/CSS</span></div>
+        <a href="https://github.com/Wildgoose223/Project2026-Gaming-Trend-Tracker">View repository →</a>
+      </article>
+
+      <article class="card">
+        <div class="status">Public Project</div>
+        <h3>YouTube Gaming Trend Analyzer</h3>
+        <p>Python ETL and analytics project that pulls gaming trends from YouTube, matches titles to games, enriches metadata, stores historical data, and generates a responsive analytics dashboard.</p>
+        <div class="tags"><span class="tag">ETL</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">PostgreSQL</span><span class="tag">Chart.js</span></div>
+        <a href="https://github.com/Wildgoose223/youtube-gaming-trend-analyzer">View repository →</a>
+      </article>
+
+      <article class="card">
+        <div class="status">Enterprise POC — Sanitized</div>
+        <h3>Webex Device Inventory Automation</h3>
+        <p>Built a Python proof-of-concept using the Cisco Webex Devices API to collect device inventory metadata and export it to an editable Excel workbook for a support team. API authentication was handled through environment variables rather than hard-coded credentials.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">REST API</span><span class="tag">Webex</span><span class="tag">openpyxl</span><span class="tag">Excel</span><span class="tag">Credential Handling</span></div>
+      </article>
+
+      <article class="card">
+        <div class="status">Hands-on Labs</div>
+        <h3>Azure Networking & Infrastructure Labs</h3>
+        <p>Built and tested Azure virtual networks, subnets, virtual machines, network interfaces, NSGs, VNet peering, routing, connectivity, and related infrastructure concepts in sandbox environments while preparing for deeper Azure administration and networking work.</p>
+        <div class="tags"><span class="tag">Azure</span><span class="tag">VNets</span><span class="tag">NSGs</span><span class="tag">VMs</span><span class="tag">Routing</span><span class="tag">Identity</span></div>
+      </article>
+
+      <article class="card">
+        <div class="status">Prototype</div>
+        <h3>IT Ticket Routing Prototype</h3>
+        <p>Created a Power Apps prototype that maps incident categories to the appropriate support teams using a SharePoint/Excel-based routing structure, with the goal of improving triage consistency and reducing unnecessary ticket handoffs.</p>
+        <div class="tags"><span class="tag">Power Apps</span><span class="tag">SharePoint</span><span class="tag">Excel</span><span class="tag">Service Operations</span></div>
+      </article>
+
+      <article class="card">
+        <div class="status">In Development</div>
+        <h3>TicketLens</h3>
+        <p>Pricing-transparency concept designed to compare official venue ticket pricing with third-party marketplace pricing, calculate markups, track historical changes, and surface pricing discrepancies through objective data.</p>
+        <div class="tags"><span class="tag">APIs</span><span class="tag">Data Collection</span><span class="tag">Price Analysis</span><span class="tag">Transparency</span></div>
+      </article>
+
+      <article class="card">
+        <div class="status">In Development</div>
+        <h3>Mio / MIOS — Personal AI System</h3>
+        <p>A privacy-first personal AI project exploring local control, permission boundaries, memory, voice interaction, safe read-only web access, graceful service failover, and a modular architecture for a long-term personal assistant platform.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">AI Systems</span><span class="tag">Privacy</span><span class="tag">Permissions</span><span class="tag">Local-first</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Selected Technical Case Studies</h2>
+    <p class="section-intro">Examples of how I approach troubleshooting and operational problems. Company-sensitive details are intentionally omitted.</p>
+
+    <div class="case">
+      <strong>Connectivity / DNS fault isolation</strong>
+      <p>Investigated a corporate web access issue by testing name resolution, direct IP connectivity, URL behavior, and HTTPS handling. Narrowed the failure to the naming/redirect layer and escalated with evidence instead of forwarding a vague “site is down” ticket.</p>
+    </div>
+
+    <div class="case">
+      <strong>Endpoint audio recovery</strong>
+      <p>Diagnosed a complete audio failure on a workstation, identified a corrupted driver condition, removed the affected driver, rebooted the system, and restored functionality through Windows driver reinstallation.</p>
+    </div>
+
+    <div class="case">
+      <strong>Virtualization and access troubleshooting</strong>
+      <p>Regularly investigate Citrix session health, VMware virtual machine availability, authentication, user connections, endpoint state, networking, and access restrictions before involving infrastructure or security teams.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Technical Focus</h2>
+    <div class="skillgrid">
+      <div class="skillbox"><h3>Infrastructure</h3><p>Citrix VDI, VMware vSphere, Windows, RDP, TCP/IP, DNS, DHCP, VPN</p></div>
+      <div class="skillbox"><h3>Identity & Endpoints</h3><p>Active Directory, Entra ID, Intune, Microsoft 365, licensing, endpoint troubleshooting</p></div>
+      <div class="skillbox"><h3>Cloud</h3><p>Azure portal, VMs, VNets, NSGs, routing, peering, storage, identity concepts</p></div>
+      <div class="skillbox"><h3>Automation & Data</h3><p>Python, PowerShell, SQL, PostgreSQL, REST APIs, Git, Power Apps</p></div>
+      <div class="skillbox"><h3>IT Operations</h3><p>ServiceNow, incident triage, SLA tracking, documentation, escalation, cross-team troubleshooting</p></div>
+      <div class="skillbox"><h3>Certifications</h3><p>Microsoft Certified: Azure Fundamentals (AZ-900) • AZ-700 in preparation</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="section-intro">Open to systems administration, infrastructure support, cloud operations, and Microsoft-focused technical roles, including opportunities in the Tampa Bay, Orlando, and Fort Myers areas.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:Samob2319@gmail.com">Samob2319@gmail.com</a>
+      <a class="btn" href="https://github.com/Wildgoose223">github.com/Wildgoose223</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Samuel O'Brien. Built as a living portfolio of infrastructure, cloud, automation, and technical projects.</div>
+</footer>
+</body>
+</html>
