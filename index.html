@@ -19,7 +19,7 @@
     nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px}
     .brand{font-weight:800}.navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.94rem}
     header{padding:98px 0 76px}.eyebrow{color:var(--accent);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
-    h1{font-size:clamp(2.8rem,7vw,5.8rem);line-height:1.02;margin:.35rem 0 1rem;max-width:950px}
+    h1{font-size:clamp(2.15rem,4.5vw,4rem);line-height:1.12;margin:.55rem 0 1rem;max-width:880px;font-weight:650;letter-spacing:-.025em}
     .lead{font-size:1.2rem;color:var(--muted);max-width:830px}
     .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
     .btn{display:inline-block;padding:11px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);font-weight:750}
@@ -66,7 +66,7 @@
 
 <header class="wrap">
   <div class="eyebrow">Infrastructure • Cloud • Automation</div>
-  <h1>I troubleshoot systems, build useful tools, and turn technical problems into evidence.</h1>
+  <h1>Infrastructure, cloud, automation, and technical problem solving.</h1>
   <p class="lead">Azure Fundamentals-certified IT Support Specialist II with enterprise experience across infrastructure troubleshooting, identity, endpoints, virtualization, networking, Microsoft 365, Intune, Citrix, VMware, ServiceNow, automation, and business-critical applications. I am building toward systems administration, infrastructure engineering, and cloud operations.</p>
   <div class="cta">
     <a class="btn primary" href="#projects">View Projects</a>
@@ -172,94 +172,46 @@
 
 <section id="cases">
   <div class="wrap">
-    <div class="eyebrow">Higher-Impact Work</div>
-    <h2>Selected Technical & Operational Case Studies</h2>
-    <p class="section-intro">These examples better represent the level of work I want to be judged on: multi-layer infrastructure troubleshooting, cloud networking, automation, and ownership of complex projects.</p>
+    <div class="eyebrow">Selected Work</div>
+    <h2>Technical & Leadership Case Studies</h2>
+    <p class="section-intro">A few examples that better represent the level of work I have handled: multi-layer infrastructure troubleshooting, cloud networking and security, automation, and team leadership.</p>
 
     <div class="casegrid">
       <article class="casecard">
         <div class="status">Enterprise Infrastructure</div>
-        <h3>Azure VM Access Failure — Fault Domain Isolation</h3>
-
-        <div class="casephase">
-          <span>Situation</span>
-          <p>Azure-hosted virtual machines were reachable at the network level, but users could not establish normal remote access. Endpoint tooling still showed the systems online, creating conflicting signals across the stack.</p>
-        </div>
-
-        <div class="casephase">
-          <span>Investigation</span>
-          <p>Compared VM reachability, RDP behavior, endpoint status, remote-management availability, and security controls. Used the evidence to separate basic VM/network health from the access-control layer rather than treating the failure as a generic VM outage.</p>
-        </div>
-
-        <div class="casephase">
-          <span>Outcome</span>
-          <p>Narrowed the issue to the security/access path affecting Azure VMs and routed it to the owning cloud/security teams with the tests already completed and the remaining blocker clearly documented.</p>
-        </div>
+        <h3>Azure VM Access — Isolating the Actual Failure Layer</h3>
+        <div class="casephase"><span>Situation</span><p>Azure-hosted VMs were reachable, but users still could not establish normal remote access. Endpoint tooling showed the machines online, so the problem was not a simple “VM is down” issue.</p></div>
+        <div class="casephase"><span>Approach</span><p>Compared VM reachability, RDP behavior, endpoint status, remote-management availability, and security/access controls to separate compute and network health from the access-control path.</p></div>
+        <div class="casephase"><span>Result</span><p>Narrowed the failure to the security/access layer affecting Azure VMs and escalated it with the tests already completed, giving the owning cloud/security team a much smaller problem to solve.</p></div>
       </article>
 
       <article class="casecard">
         <div class="status">Azure Networking & Security</div>
-        <h3>Application Delivery + Firewall Build & Troubleshooting</h3>
-
-        <div class="casephase">
-          <span>Build</span>
-          <p>Created Azure network environments with dedicated subnets, Windows Server/IIS backends, Application Gateway listeners and backend pools, path-based routing, Azure Firewall, user-defined routes, DNS configuration, and DNAT/network/application rules.</p>
-        </div>
-
-        <div class="casephase">
-          <span>Troubleshooting</span>
-          <p>Worked through failed firewall provisioning using Activity Logs and resource JSON, corrected rule collection placement and priority conflicts, and validated routing, health probes, backend status, and TCP reachability.</p>
-        </div>
-
-        <div class="casephase">
-          <span>Outcome</span>
-          <p>Reached healthy Application Gateway backends with HTTP 200 probe responses, completed firewall lab validations, and documented exactly what was verified versus what remained unconfirmed.</p>
-        </div>
+        <h3>Application Gateway & Azure Firewall Labs</h3>
+        <div class="casephase"><span>Build</span><p>Built Azure network environments with dedicated subnets, Windows Server/IIS backends, Application Gateway listeners and pools, path-based routing, Azure Firewall, user-defined routes, DNS configuration, and DNAT/network/application rules.</p></div>
+        <div class="casephase"><span>Troubleshooting</span><p>Used Activity Logs and resource JSON to investigate failed firewall provisioning, corrected rule collection placement and priority conflicts, and tested routing, backend health, probes, and TCP reachability.</p></div>
+        <div class="casephase"><span>Result</span><p>Reached healthy Application Gateway backends with HTTP 200 probe responses and completed the firewall validations while documenting exactly what was and was not independently verified.</p></div>
       </article>
 
       <article class="casecard">
         <div class="status">API / Automation</div>
         <h3>Webex Device Inventory POC</h3>
-
-        <div class="casephase">
-          <span>Problem</span>
-          <p>Support staff needed a centralized, editable device inventory instead of repeatedly gathering device details manually from Webex Control Hub.</p>
-        </div>
-
-        <div class="casephase">
-          <span>Build</span>
-          <p>Validated Webex Devices API access, wrote a Python extraction workflow with requests, generated Excel output with openpyxl, and kept API authentication outside the code through environment variables.</p>
-        </div>
-
-        <div class="casephase">
-          <span>Outcome</span>
-          <p>Produced a shareable OneDrive-based inventory that Tier II could maintain and extend, while establishing a path for future Workspace API and RoomOS/xAPI enrichment.</p>
-        </div>
+        <div class="casephase"><span>Problem</span><p>Support staff needed a centralized device inventory instead of repeatedly gathering device details manually from Webex Control Hub.</p></div>
+        <div class="casephase"><span>Build</span><p>Validated Webex Devices API access, created a Python extraction workflow, generated Excel output with openpyxl, and kept API authentication outside the code through environment variables.</p></div>
+        <div class="casephase"><span>Result</span><p>Produced a shareable inventory that could be maintained by the support team and extended later with additional Webex data sources.</p></div>
       </article>
 
       <article class="casecard">
-        <div class="status">Project Leadership</div>
-        <h3>Large-Scale Project Delivery</h3>
-
-        <div class="casephase">
-          <span>Scope</span>
-          <p>Before moving fully into IT, managed and supported complex commercial demolition and construction programs involving major sites, multiple vendors, schedules, budgets, compliance requirements, staffing, and operational logistics.</p>
-        </div>
-
-        <div class="casephase">
-          <span>Responsibility</span>
-          <p>Coordinated RFIs, submittals, procurement, reporting, quality control, vendor communication, staffing, scheduling, budgets, and issue resolution across concurrent projects.</p>
-        </div>
-
-        <div class="casephase">
-          <span>Notable Work</span>
-          <p>Project experience included work supporting the World Trade Center North Tower/PATH area and the Apple Cube rebuild — experience that still influences how I organize technical work, communicate across teams, and manage risk.</p>
-        </div>
+        <div class="status">Leadership / Operations</div>
+        <h3>Managing Crews, Schedule, and Cost</h3>
+        <div class="casephase"><span>Responsibility</span><p>Before moving fully into IT, I managed construction and demolition work with crews of roughly 30 people along with vendors, scheduling, logistics, procurement, reporting, and day-to-day field issues.</p></div>
+        <div class="casephase"><span>Approach</span><p>Balanced manpower, sequencing, vendor coordination, and schedule pressure while keeping the job moving safely and avoiding unnecessary downtime or cost.</p></div>
+        <div class="casephase"><span>Business Impact</span><p>When work could be completed ahead of schedule without sacrificing quality or safety, I pushed for that efficiency because finishing faster reduced labor and operating costs for the company.</p></div>
       </article>
     </div>
 
     <div class="methodbar" aria-label="Troubleshooting workflow">
-      <div class="methodstep"><b>01</b>Establish symptoms</div>
+      <div class="methodstep"><b>01</b>Understand the problem</div>
       <div class="methodstep"><b>02</b>Verify what works</div>
       <div class="methodstep"><b>03</b>Isolate the layer</div>
       <div class="methodstep"><b>04</b>Test the cause</div>
