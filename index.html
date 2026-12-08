@@ -3,44 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Samuel O'Brien — Infrastructure, cloud, automation, and technical project portfolio.">
+  <meta name="description" content="Samuel O'Brien — infrastructure, cloud, automation, Azure, and technical project portfolio.">
   <title>Samuel O'Brien | Infrastructure • Cloud • Automation</title>
   <style>
     :root{
-      --bg:#0b1020;--panel:#121a2d;--panel2:#17213a;--text:#eef4ff;--muted:#aebbd2;
-      --accent:#6ee7ff;--accent2:#8b9cff;--line:#263554;--max:1120px
+      --bg:#0a1020;--panel:#121a2d;--panel2:#17213a;--text:#eef4ff;--muted:#aebbd2;
+      --accent:#72e6ff;--accent2:#8d9cff;--line:#263554;--good:#8ef0b6;--max:1160px
     }
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
     body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:
-      radial-gradient(circle at top right,#152044 0,transparent 35%),var(--bg);color:var(--text);line-height:1.6}
-    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+      radial-gradient(circle at 82% 3%,#18254d 0,transparent 34%),var(--bg);color:var(--text);line-height:1.62}
+    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
     .wrap{max-width:var(--max);margin:auto;padding:0 22px}
-    nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    nav{position:sticky;top:0;z-index:20;background:rgba(10,16,32,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
     nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px}
-    .brand{font-weight:800;letter-spacing:.2px}
-    .navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
-    header{padding:96px 0 72px}
-    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem}
-    h1{font-size:clamp(2.7rem,7vw,5.6rem);line-height:1.02;margin:.35rem 0 1rem;max-width:900px}
-    .lead{font-size:1.2rem;color:var(--muted);max-width:800px}
+    .brand{font-weight:800}.navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.94rem}
+    header{padding:98px 0 76px}.eyebrow{color:var(--accent);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+    h1{font-size:clamp(2.8rem,7vw,5.8rem);line-height:1.02;margin:.35rem 0 1rem;max-width:950px}
+    .lead{font-size:1.2rem;color:var(--muted);max-width:830px}
     .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-    .btn{display:inline-block;padding:11px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);font-weight:700}
+    .btn{display:inline-block;padding:11px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);font-weight:750}
     .btn.primary{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#07111d;border:0}
-    section{padding:64px 0}
-    h2{font-size:2rem;margin:0 0 10px}.section-intro{color:var(--muted);max-width:760px;margin-bottom:28px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+    section{padding:66px 0}h2{font-size:2.05rem;margin:0 0 10px}.section-intro{color:var(--muted);max-width:800px;margin-bottom:28px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
     .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:22px}
-    .card h3{margin-top:0;font-size:1.22rem}.card p{color:var(--muted)}
+    .card h3{margin:.3rem 0 .65rem;font-size:1.22rem}.card p{color:var(--muted);margin:.4rem 0}
+    .status{font-size:.76rem;font-weight:850;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
     .tags{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}
-    .tag{font-size:.78rem;padding:5px 8px;border-radius:999px;background:#0d1630;border:1px solid var(--line);color:#c8d6ef}
-    .status{font-size:.78rem;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
-    .case{border-left:3px solid var(--accent2);padding-left:18px;margin:24px 0}
-    .case strong{display:block;margin-bottom:4px}.case p{margin:.25rem 0;color:var(--muted)}
+    .tag{font-size:.77rem;padding:5px 8px;border-radius:999px;background:#0d1630;border:1px solid var(--line);color:#c8d6ef}
+    .proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:22px}
+    .proofbox{background:#10182b;border:1px solid var(--line);border-radius:14px;padding:18px}
+    .proofbox strong{display:block;margin-bottom:5px}.proofbox span{color:var(--muted);font-size:.94rem}
+    .case{border-left:3px solid var(--accent2);padding-left:18px;margin:25px 0}.case strong{display:block;margin-bottom:4px}.case p{margin:.25rem 0;color:var(--muted)}
     .skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
     .skillbox{padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
     .skillbox h3{margin:0 0 7px;font-size:1rem}.skillbox p{margin:0;color:var(--muted);font-size:.94rem}
+    .callout{margin-top:28px;padding:20px;border:1px solid #31506b;border-radius:14px;background:linear-gradient(135deg,#101d33,#0e1728)}
     footer{border-top:1px solid var(--line);padding:34px 0 50px;color:var(--muted)}
-    @media(max-width:650px){.navlinks{display:none}header{padding-top:70px}}
+    @media(max-width:680px){.navlinks{display:none}header{padding-top:72px}}
   </style>
 </head>
 <body>
@@ -48,15 +48,15 @@
   <div class="wrap">
     <div class="brand">Samuel O'Brien</div>
     <div class="navlinks">
-      <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Case Studies</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#azure">Azure</a><a href="#cases">Case Studies</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
     </div>
   </div>
 </nav>
 
 <header class="wrap">
   <div class="eyebrow">Infrastructure • Cloud • Automation</div>
-  <h1>I troubleshoot systems, build useful tools, and keep learning deeper infrastructure.</h1>
-  <p class="lead">Azure Fundamentals-certified IT Support Specialist II with hands-on enterprise experience across identity, endpoints, virtualization, networking, Microsoft 365, Intune, Citrix, VMware, ServiceNow, and business-critical applications. I am building toward systems administration, infrastructure, and cloud operations roles.</p>
+  <h1>I troubleshoot systems, build useful tools, and turn technical problems into evidence.</h1>
+  <p class="lead">Azure Fundamentals-certified IT Support Specialist II with enterprise experience across infrastructure troubleshooting, identity, endpoints, virtualization, networking, Microsoft 365, Intune, Citrix, VMware, ServiceNow, automation, and business-critical applications. I am building toward systems administration, infrastructure engineering, and cloud operations.</p>
   <div class="cta">
     <a class="btn primary" href="#projects">View Projects</a>
     <a class="btn" href="https://github.com/Wildgoose223">GitHub Profile</a>
@@ -68,19 +68,20 @@
 <section id="about">
   <div class="wrap">
     <h2>About</h2>
-    <p class="section-intro">My background combines enterprise IT support, infrastructure troubleshooting, automation, data projects, and prior project management. I am especially interested in roles where I can move beyond ticket resolution into deeper platform ownership, systems administration, cloud operations, and engineering-focused work.</p>
+    <p class="section-intro">My background combines enterprise support, infrastructure troubleshooting, cloud labs, automation, API integration, data projects, and earlier project management experience. The common thread is practical problem solving: isolate the failure, verify what is actually happening, document the evidence, and either resolve it or hand it to the owning team with a much narrower problem.</p>
   </div>
 </section>
 
 <section id="projects">
   <div class="wrap">
     <h2>Selected Projects</h2>
-    <p class="section-intro">A mix of public software projects, infrastructure labs, automation work, and sanitized enterprise proof-of-concepts.</p>
+    <p class="section-intro">Public software projects, cloud lab work, automation proof-of-concepts, and sanitized enterprise technical work.</p>
     <div class="grid">
+
       <article class="card">
         <div class="status">Public Project</div>
         <h3>Project2026 — Gaming Trend Analytics Platform</h3>
-        <p>Multi-source analytics platform that compares gaming trends across YouTube and Steam, stores historical snapshots in PostgreSQL, enriches data through RAWG, and generates a hosted dashboard.</p>
+        <p>Multi-source analytics platform that tracks gaming trends across YouTube and Steam, stores historical snapshots in PostgreSQL, enriches data with RAWG metadata, and generates a hosted dashboard for cross-platform analysis.</p>
         <div class="tags"><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">YouTube API</span><span class="tag">Steam API</span><span class="tag">RAWG API</span><span class="tag">HTML/CSS</span></div>
         <a href="https://github.com/Wildgoose223/Project2026-Gaming-Trend-Tracker">View repository →</a>
       </article>
@@ -88,7 +89,7 @@
       <article class="card">
         <div class="status">Public Project</div>
         <h3>YouTube Gaming Trend Analyzer</h3>
-        <p>Python ETL and analytics project that pulls gaming trends from YouTube, matches titles to games, enriches metadata, stores historical data, and generates a responsive analytics dashboard.</p>
+        <p>Python ETL and analytics project that collects trending gaming content, identifies games through alias matching, enriches metadata, stores trend history, and produces a responsive dashboard with interactive visualization.</p>
         <div class="tags"><span class="tag">ETL</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">PostgreSQL</span><span class="tag">Chart.js</span></div>
         <a href="https://github.com/Wildgoose223/youtube-gaming-trend-analyzer">View repository →</a>
       </article>
@@ -96,49 +97,76 @@
       <article class="card">
         <div class="status">Enterprise POC — Sanitized</div>
         <h3>Webex Device Inventory Automation</h3>
-        <p>Built a Python proof-of-concept using the Cisco Webex Devices API to collect device inventory metadata and export it to an editable Excel workbook for a support team. API authentication was handled through environment variables rather than hard-coded credentials.</p>
+        <p>Built a Python proof-of-concept using the Cisco Webex Devices API to collect device metadata and export it into an editable Excel inventory for support-team use. Authentication was handled with an environment variable rather than hard-coded credentials.</p>
         <div class="tags"><span class="tag">Python</span><span class="tag">REST API</span><span class="tag">Webex</span><span class="tag">openpyxl</span><span class="tag">Excel</span><span class="tag">Credential Handling</span></div>
-      </article>
-
-      <article class="card">
-        <div class="status">Hands-on Labs</div>
-        <h3>Azure Networking & Infrastructure Labs</h3>
-        <p>Built and tested Azure virtual networks, subnets, virtual machines, network interfaces, NSGs, VNet peering, routing, connectivity, and related infrastructure concepts in sandbox environments while preparing for deeper Azure administration and networking work.</p>
-        <div class="tags"><span class="tag">Azure</span><span class="tag">VNets</span><span class="tag">NSGs</span><span class="tag">VMs</span><span class="tag">Routing</span><span class="tag">Identity</span></div>
       </article>
 
       <article class="card">
         <div class="status">Prototype</div>
         <h3>IT Ticket Routing Prototype</h3>
-        <p>Created a Power Apps prototype that maps incident categories to the appropriate support teams using a SharePoint/Excel-based routing structure, with the goal of improving triage consistency and reducing unnecessary ticket handoffs.</p>
+        <p>Created a Power Apps prototype that maps incident categories to the correct support teams using a SharePoint/Excel routing structure, aimed at improving triage consistency and reducing avoidable ticket handoffs.</p>
         <div class="tags"><span class="tag">Power Apps</span><span class="tag">SharePoint</span><span class="tag">Excel</span><span class="tag">Service Operations</span></div>
+      </article>
+
+      <article class="card">
+        <div class="status">Technical Work — Sanitized</div>
+        <h3>Browser Extension Deployment & Policy Troubleshooting</h3>
+        <p>Worked with PowerShell-based browser extension deployment logic that manages machine- and user-level policy registry paths for Chromium browsers, including force-install entries, installation-source configuration, validation, and removal behavior.</p>
+        <div class="tags"><span class="tag">PowerShell</span><span class="tag">Windows Registry</span><span class="tag">Edge</span><span class="tag">Chrome</span><span class="tag">Policy</span></div>
       </article>
 
       <article class="card">
         <div class="status">In Development</div>
         <h3>TicketLens</h3>
-        <p>Pricing-transparency concept designed to compare official venue ticket pricing with third-party marketplace pricing, calculate markups, track historical changes, and surface pricing discrepancies through objective data.</p>
+        <p>Ticket-pricing transparency concept designed to compare official venue pricing with third-party marketplace pricing, calculate markups, track historical changes, and surface discrepancies through objective data rather than anecdote.</p>
         <div class="tags"><span class="tag">APIs</span><span class="tag">Data Collection</span><span class="tag">Price Analysis</span><span class="tag">Transparency</span></div>
       </article>
 
       <article class="card">
         <div class="status">In Development</div>
         <h3>Mio / MIOS — Personal AI System</h3>
-        <p>A privacy-first personal AI project exploring local control, permission boundaries, memory, voice interaction, safe read-only web access, graceful service failover, and a modular architecture for a long-term personal assistant platform.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">AI Systems</span><span class="tag">Privacy</span><span class="tag">Permissions</span><span class="tag">Local-first</span></div>
+        <p>A privacy-first, local-first personal AI architecture focused on controlled permissions, memory, voice interaction, read-only web exploration, explicit trust boundaries, service failover, and modular growth over time.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">AI Systems</span><span class="tag">Local-first</span><span class="tag">Privacy</span><span class="tag">Permissions</span><span class="tag">Failover Design</span></div>
       </article>
+
     </div>
   </div>
 </section>
 
-<section id="experience">
+<section id="azure">
+  <div class="wrap">
+    <h2>Azure Hands-On Work</h2>
+    <p class="section-intro">My Azure development has moved beyond fundamentals into hands-on networking, application delivery, security, and troubleshooting labs while preparing for AZ-700 and strengthening administrator-level skills.</p>
+
+    <div class="proof">
+      <div class="proofbox"><strong>Networking & Connectivity</strong><span>VNets, subnet design, CIDR, private/public IPs, NICs, NSGs, VNet peering, user-defined routes, custom DNS, Bastion, NAT Gateway, Private Link, Private Endpoints, service endpoints, VPN and hybrid connectivity concepts.</span></div>
+      <div class="proofbox"><strong>Application Delivery</strong><span>Windows Server and Ubuntu VMs, IIS backends, Application Gateway, HTTP listeners, backend pools, health probes, backend settings, and URL path-based routing.</span></div>
+      <div class="proofbox"><strong>Security & Governance</strong><span>Azure Firewall Basic, Firewall Policy, application/network/DNAT rules, rule priorities, NSGs, RBAC, resource locks, Azure Policy, WAF concepts, tags, subscriptions, and ARM fundamentals.</span></div>
+      <div class="proofbox"><strong>Monitoring & Troubleshooting</strong><span>Activity Logs, resource JSON, Network Watcher concepts, VM-to-VM connectivity, DNS and port testing, routing validation, Azure Monitor, Log Analytics, KQL fundamentals, Azure Advisor, and PowerShell TCP connectivity testing.</span></div>
+    </div>
+
+    <div class="callout">
+      <strong>Application Gateway lab:</strong> built a VNet with dedicated gateway/backend subnets, deployed two Windows Server IIS backends, configured listener/backend pools/settings, added path-based routing, and confirmed both backend pools healthy with HTTP 200 probe responses.
+    </div>
+
+    <div class="callout">
+      <strong>Azure Firewall lab:</strong> deployed Azure Firewall Basic, configured a default route to the firewall private IP, created application/network/DNAT rules, investigated a failed provisioning state through Activity Logs and resource JSON, corrected rule placement and priority conflicts, and validated TCP reachability to the firewall public endpoint.
+    </div>
+
+    <div class="callout">
+      <strong>Operational troubleshooting:</strong> practiced real Azure VM access and connectivity investigation in the portal, including RDP/connectivity flows, permission boundaries, VM state, and escalation when deeper infrastructure or security ownership was required. Work-environment identifiers and screenshots are intentionally not published.
+    </div>
+  </div>
+</section>
+
+<section id="cases">
   <div class="wrap">
     <h2>Selected Technical Case Studies</h2>
-    <p class="section-intro">Examples of how I approach troubleshooting and operational problems. Company-sensitive details are intentionally omitted.</p>
+    <p class="section-intro">Sanitized examples of how I approach support and infrastructure problems in an enterprise environment.</p>
 
     <div class="case">
       <strong>Connectivity / DNS fault isolation</strong>
-      <p>Investigated a corporate web access issue by testing name resolution, direct IP connectivity, URL behavior, and HTTPS handling. Narrowed the failure to the naming/redirect layer and escalated with evidence instead of forwarding a vague “site is down” ticket.</p>
+      <p>Investigated a corporate web access issue by testing name resolution, direct IP connectivity, URL behavior, and HTTPS handling. Narrowed the problem to the naming/redirect layer and escalated with evidence instead of forwarding a vague “site is down” ticket.</p>
     </div>
 
     <div class="case">
@@ -148,7 +176,12 @@
 
     <div class="case">
       <strong>Virtualization and access troubleshooting</strong>
-      <p>Regularly investigate Citrix session health, VMware virtual machine availability, authentication, user connections, endpoint state, networking, and access restrictions before involving infrastructure or security teams.</p>
+      <p>Investigate Citrix session health, VMware virtual machine availability, authentication, user connections, endpoint state, networking, and access restrictions before involving infrastructure or security teams.</p>
+    </div>
+
+    <div class="case">
+      <strong>Escalation with narrowed evidence</strong>
+      <p>When an issue requires another team's permissions or ownership, I try to determine the likely fault domain first—identity, endpoint, network, security control, application, or infrastructure—then send the owning team what has already been tested and what remains unresolved.</p>
     </div>
   </div>
 </section>
@@ -157,12 +190,12 @@
   <div class="wrap">
     <h2>Technical Focus</h2>
     <div class="skillgrid">
-      <div class="skillbox"><h3>Infrastructure</h3><p>Citrix VDI, VMware vSphere, Windows, RDP, TCP/IP, DNS, DHCP, VPN</p></div>
-      <div class="skillbox"><h3>Identity & Endpoints</h3><p>Active Directory, Entra ID, Intune, Microsoft 365, licensing, endpoint troubleshooting</p></div>
-      <div class="skillbox"><h3>Cloud</h3><p>Azure portal, VMs, VNets, NSGs, routing, peering, storage, identity concepts</p></div>
-      <div class="skillbox"><h3>Automation & Data</h3><p>Python, PowerShell, SQL, PostgreSQL, REST APIs, Git, Power Apps</p></div>
+      <div class="skillbox"><h3>Infrastructure</h3><p>Citrix VDI, VMware vSphere, Windows 10/11, RDP, TCP/IP, DNS, DHCP, VPN</p></div>
+      <div class="skillbox"><h3>Identity & Endpoints</h3><p>Active Directory, ADManager, Entra ID, Intune, Microsoft 365, licensing, endpoint configuration</p></div>
+      <div class="skillbox"><h3>Azure</h3><p>VMs, VNets, subnets, NSGs, routing, peering, App Gateway, Azure Firewall, DNS, Bastion, monitoring concepts</p></div>
+      <div class="skillbox"><h3>Automation & Data</h3><p>Python, PowerShell, SQL, PostgreSQL, REST APIs, Git, Power Apps, openpyxl</p></div>
       <div class="skillbox"><h3>IT Operations</h3><p>ServiceNow, incident triage, SLA tracking, documentation, escalation, cross-team troubleshooting</p></div>
-      <div class="skillbox"><h3>Certifications</h3><p>Microsoft Certified: Azure Fundamentals (AZ-900) • AZ-700 in preparation</p></div>
+      <div class="skillbox"><h3>Certifications</h3><p>Microsoft Certified: Azure Fundamentals (AZ-900) • AZ-700 active preparation • AZ-104 study and hands-on practice</p></div>
     </div>
   </div>
 </section>
@@ -170,7 +203,7 @@
 <section id="contact">
   <div class="wrap">
     <h2>Contact</h2>
-    <p class="section-intro">Open to systems administration, infrastructure support, cloud operations, and Microsoft-focused technical roles, including opportunities in the Tampa Bay, Orlando, and Fort Myers areas.</p>
+    <p class="section-intro">Open to systems administration, infrastructure support, cloud operations, Microsoft-focused technical roles, and other positions where broad troubleshooting experience can grow into deeper platform ownership. Relocation focus: Tampa Bay, Orlando, and Fort Myers.</p>
     <div class="cta">
       <a class="btn primary" href="mailto:Samob2319@gmail.com">Samob2319@gmail.com</a>
       <a class="btn" href="https://github.com/Wildgoose223">github.com/Wildgoose223</a>
@@ -180,7 +213,7 @@
 </main>
 
 <footer>
-  <div class="wrap">© 2026 Samuel O'Brien. Built as a living portfolio of infrastructure, cloud, automation, and technical projects.</div>
+  <div class="wrap">© 2026 Samuel O'Brien. Living portfolio of infrastructure, cloud, automation, and technical project work.</div>
 </footer>
 </body>
 </html>
